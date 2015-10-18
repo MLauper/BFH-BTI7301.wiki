@@ -3,8 +3,46 @@
 ## Installation Developement Environment
 This section describes the installation and configuration to run lisp, fuse, slime, etc.
 
-### Emacs
+### Emacs (editor)
 `apt-get install emacs`
+
+### SBCL (Lisp runtime)
+`apt-get install sbcl`
+
+### Quicklisp (Lisp Library Manager)
+`curl -O https://beta.quicklisp.org/quicklisp.lisp`
+
+`sbcl --load quicklisp.lisp`
+
+`(quicklisp-quickstart:install)`
+
+`(ql:add-to-init-file)`
+
+### Add Melpa package repository
+http://melpa.org/#/getting-started
+
+### Slime
+`pack-inst Ret slime`
+
+Add to .emacs:
+
+`(setq inferior-lisp-program "/usr/bin/sbcl")`
+
+### Add fuse c-code
+apt-get install fuse
+
+### Load cl-fuse-meta-fs
+`(ql:quickload "cl-fuse-meta-fs")`
+
+-> Results in error, work around (yes, this is stupid... I have no idea how to adjust the search path of cffi):
+
+Copy fuse include files 
+
+configure && make && make install
+
+cp /root/fuse-2.9.3/include/* /root/quicklisp/dists/quicklisp/software/cffi_0.16.1
+
+cp /root/fuse-2.9.3/include/* /root/quicklisp/dists/quicklisp/software/cffi_0.16.1/fuse
 
 ### Tutorial Common Lisp Object System CLOS
 http://www.gigamonkeys.com/book/object-reorientation-classes.html
