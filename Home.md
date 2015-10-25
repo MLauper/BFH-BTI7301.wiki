@@ -10,6 +10,8 @@ This section describes the installation and configuration to run lisp, fuse, sli
 `apt-get install sbcl`
 
 ### Quicklisp (Lisp Library Manager)
+`apt-get install curl`
+
 `curl -O https://beta.quicklisp.org/quicklisp.lisp`
 
 `sbcl --load quicklisp.lisp`
