@@ -58,6 +58,11 @@ https://raw.githubusercontent.com/fb08af68/cl-fuse-meta-fs/master/lisp-meta-fs-t
 
 Copy code into slime / sbcl console
 
+## External Documentation
+API cl-fuse: http://quickdocs.org/cl-fuse/api
+
+API cl-fuse-meta-fs: http://quickdocs.org/cl-fuse-meta-fs/api
+
 Tutorial Common Lisp Object System CLOS
 =======================================
 
