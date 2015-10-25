@@ -53,7 +53,10 @@ apt-get install gcc
 ### Load cl-fuse-meta-fs
 `(ql:quickload "cl-fuse-meta-fs")`
 
+### Run sample code
+https://raw.githubusercontent.com/fb08af68/cl-fuse-meta-fs/master/lisp-meta-fs-test.lisp
 
+Copy code into slime / sbcl console
 
 Tutorial Common Lisp Object System CLOS
 =======================================
