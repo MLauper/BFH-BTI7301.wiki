@@ -56,7 +56,8 @@ apt-get install gcc
 ### Run sample code
 https://raw.githubusercontent.com/fb08af68/cl-fuse-meta-fs/master/lisp-meta-fs-test.lisp
 
-Copy code into slime / sbcl console
+Copy code into slime / sbcl console. Running sbcl --load lisp-meta-fs-test.lisp also works fine.
+C-c C-k doesn't work. I don't see the difference between pasting the code in the console and compile-and-load.
 
 ## External Documentation
 API cl-fuse: http://quickdocs.org/cl-fuse/api
