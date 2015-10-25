@@ -45,6 +45,9 @@ Add to .emacs:
 ### Add fuse c-code
 apt-get install fuse
 
+### Install gcc
+apt-get install gcc
+
 ### Load cl-fuse-meta-fs
 `(ql:quickload "cl-fuse-meta-fs")`
 
