@@ -53,17 +53,11 @@ apt-get install gcc
 ### Load cl-fuse-meta-fs
 `(ql:quickload "cl-fuse-meta-fs")`
 
--> Results in error, work around (yes, this is stupid... I have no idea how to adjust the search path of cffi):
 
-Copy fuse include files 
 
-configure && make && make install
+Tutorial Common Lisp Object System CLOS
+=======================================
 
-cp /root/fuse-2.9.3/include/* /root/quicklisp/dists/quicklisp/software/cffi_0.16.1
-
-cp /root/fuse-2.9.3/include/* /root/quicklisp/dists/quicklisp/software/cffi_0.16.1/fuse
-
-### Tutorial Common Lisp Object System CLOS
 http://www.gigamonkeys.com/book/object-reorientation-classes.html
 
 http://cl-cookbook.sourceforge.net/clos-tutorial/
