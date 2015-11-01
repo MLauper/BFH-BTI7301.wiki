@@ -57,7 +57,7 @@ apt-get install gcc
 `(ql:quickload "quickproject")`
 
 ### Make Project Skeleton
-* (quickproject:make-project #p"~/code/BFH-BTI7301/" :depends-on '(cl-fuse))
+`(quickproject:make-project #p"~/code/BFH-BTI7301/" :depends-on '(cl-fuse))`
 
 ### Run sample code
 https://raw.githubusercontent.com/fb08af68/cl-fuse-meta-fs/master/lisp-meta-fs-test.lisp
