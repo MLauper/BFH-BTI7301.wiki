@@ -44,6 +44,7 @@ Add to .emacs:
 
 ### Add fuse c-code
 apt-get install fuse
+apt-get install libfuse-dev
 
 apt-get install libfuse-dev
 
